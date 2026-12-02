@@ -1,0 +1,166 @@
+[00:00] In the next 10 minutes, you'll learn exactly how you can become a high-performing, highly
+[00:03] paid Rust developer, doing what you love.
+[00:06] Whether you want to break into blockchain, embedded systems, or any other industry where
+[00:10] Rust is in high demand.
+[00:12] This short training will absolutely be the most valuable thing you watch this week,
+[00:15] maybe ever.
+[00:16] In this training, I'll walk you through our simple, yet effective, 3-step Rust roadmap
+[00:20] that all our private students use to become professional Rust developers.
+[00:24] And I know for a fact that this roadmap will work for you too, because it's worked
+[00:27] for our student Amanda, who was able to land her first full-time Rust position in blockchain.
+[00:31] And Chris went from barely getting only one Rust interview a month, to getting interviewed
+[00:35] every week.
+[00:36] Ryan, Sean, Nick were all able to perform as senior Rust developers at companies like
+[00:41] Elasticsearch, Morgan Stanley, Toyota, and more.
+[00:44] And they all had one thing in common, which is that they were not Rust experts, they
+[00:48] were not geniuses, and they didn't have years of professional Rust experience.
+[00:52] But we were able to help them become Rust developers using this roadmap.
+[00:55] If they could do it, I'm 100% confident you can too.
+[00:59] So let's cut straight to the first step in our proven 3-step Rust roadmap.
+[01:03] But before that, hey I'm Bogdan, creator of Let's Get Rusty.
+[01:06] We run the largest Rust programming channel in the world, and we've helped over 100,000
+[01:11] developers learn Rust.
+[01:12] And more importantly, we've helped developers, just like you, land real Rust jobs.
+[01:17] And right now, I'll explain exactly how we do that using this simple 3-step roadmap.
+[01:21] So let's dive right in.
+[01:23] The very first step to mastering Rust is, not surprisingly, mastering the fundamentals.
+[01:27] But here's the key that so many people miss.
+[01:30] You don't need to learn everything there is to know about Rust.
+[01:32] At least in the beginning, you want to focus on the 20% of Rust that will give you 80%
+[01:37] of the knowledge you need to be productive in Rust.
+[01:39] So many developers get overwhelmed with the amount of Rust material they have to go through
+[01:43] just to write a basic Rust program.
+[01:45] Rust can feel like a pretty huge language, right?
+[01:48] And when everything feels important, it's really hard to make progress on anything.
+[01:51] Here's the thing, you don't need to learn all of Rust to get started, and you definitely
+[01:55] don't need to learn it all at once.
+[01:57] I'll give you an example.
+[01:59] Let's say you're a backend engineer, and you specialize in designing and building high
+[02:02] performance distributed systems.
+[02:05] Then you'll want to have a more extensive knowledge of Async Rust, the Tokyo runtime,
+[02:09] Rust's trace system, and serialization and deserialization in Rust.
+[02:13] But you don't need to be an expert in the borrow checker or the foreign function
+[02:17] interface.
+[02:18] On the other hand, let's say you're a low-level systems or embedded engineer.
+[02:21] Then you'll need to understand the borrow checker, the foreign function interface, no
+[02:24] STD Rust, allocators, and the type state pattern in Rust like the back of your hand.
+[02:29] Whatever you specialize in, be it high performance desktop apps, smart contracts in Rust, or
+[02:34] whatever else, you'll need to learn the 20% of Rust that will make you productive
+[02:38] for that specific use case.
+[02:39] The key is, you want to learn just enough to start building real Rust software as fast
+[02:43] as possible.
+[02:44] Watching endless tutorials won't get you to the next level, unfortunately.
+[02:48] When I work with my students, I aim to get them up to speed with the Rust fundamentals
+[02:52] in less than a month, regardless of their starting point.
+[02:55] Because the reality is, you can never truly internalize your learning by passively consuming
+[02:59] material.
+[03:00] At some point, you'll need to take the leap, move beyond the basics, and start building
+[03:03] real Rust software.
+[03:05] Now that you've got the fundamentals down, the next step is to prove your skills in
+[03:09] a way that commands attention from companies and recruiters.
+[03:12] Because no one hires you just because you know the fundamentals.
+[03:15] They hire you because you can build real Rust software that solves real problems.
+[03:19] And if you're not getting the Rust job opportunities that you want, then this is likely your problem
+[03:23] and why step 2 is so important.
+[03:26] So let's talk about step 2.
+[03:28] Step 2 in our 3-step Rust roadmap is all about building a killer, job-ready Rust portfolio.
+[03:34] Not just any portfolio, but a well-architected, professional-grade portfolio that's so good
+[03:39] that companies and recruiters go, wow, this is the exact candidate we've been looking
+[03:44] for.
+[03:45] And here's how we do it.
+[03:46] There are two key things we look for when we help our private students build their killer,
+[03:50] job-ready portfolios.
+[03:52] The first key is relevance.
+[03:54] We focus on building the type of projects that directly align with what top Rust companies
+[03:58] are actively hiring for.
+[03:59] We're talking about things like high-performance microservices, blockchain analysis and crypto
+[04:04] trading tools, and ultra-optimized embedded systems that run on constrained hardware.
+[04:09] Notice that these aren't just side projects.
+[04:11] This is the type of real-world experience that hiring managers want to see.
+[04:14] The second key is substance, because it's not enough for your code to just run.
+[04:19] It needs to be clean, modular, and thoughtfully architected.
+[04:22] The kind of code that makes a hiring manager say, this is the engineer I want.
+[04:26] Your portfolio isn't just a showcase, it's supposed to be undeniable proof that
+[04:30] you can think and work like a professional Rust engineer.
+[04:33] And the best thing about this is, you don't need 10 different projects.
+[04:37] Just 2 or 3 strong ones is enough, if they're built right.
+[04:40] And once you have that job-ready portfolio, you're no longer just the beginner spamming
+[04:44] resumes into a black hole.
+[04:45] You're someone companies actually want to interview and hire as part of their team.
+[04:49] For example, when we worked with Sergi, who's a data systems engineer, we helped them build
+[04:53] an adaptive load balancer in Rust, which leverages the Apache Data Fusion library
+[04:58] that is written in Rust as well.
+[05:00] We also helped them become a regular open-source contributor to the Apache Data Fusion library,
+[05:05] which is used heavily in data systems.
+[05:07] This gave him exactly the type of experience employers in his space are looking for.
+[05:12] And when we worked with Bruno, a crypto fund manager turned Web3 developer, we helped him
+[05:16] build a custom decentralized ledger from scratch, as well as performance sensitive trading software,
+[05:21] which his company is now using for crypto trading.
+[05:24] Okay, now let's say you've built a killer portfolio as we've described here, but how
+[05:28] do you actually get it in front of companies?
+[05:30] This is probably one of the biggest mistakes I see.
+[05:33] Researchers spend months and months building great Rust projects, but then they wonder
+[05:37] why nothing happens.
+[05:39] It's because they skipped this last step.
+[05:41] Alright, step 3.
+[05:42] This is the step that so many engineers neglect, but it's arguably the most critical step.
+[05:47] Step 3 in our 3-step Rust roadmap is to get connected to the right people, and learn
+[05:52] how to market yourself as a Rust developer.
+[05:54] Because even with a strong portfolio, if nobody knows about you, then you're invisible.
+[05:59] To get the desired Rust jobs, you'll want to get connected with Rust recruiters who
+[06:03] already have open Rust roles, build relationships with developers who already work at Rust companies,
+[06:08] and can give you referrals, and position yourself properly.
+[06:11] So when companies or recruiters look at you, they immediately know what you bring to the
+[06:15] table.
+[06:16] Now, this doesn't mean you have to write a thousand blog posts or become some social
+[06:20] media tech influencer, but it does mean that you need a simple and effective strategy
+[06:24] to get your work, your resume, your portfolio in front of the right people.
+[06:29] You want to gain as much attention from companies and recruiters as humanly possible.
+[06:33] And more specifically, here's what we do when we work with our private students.
+[06:37] When we work with students, we show them exactly how to get connected with our Rust recruiter
+[06:41] network that's actively hiring for Rust developers, how to utilize reliable, personal referrals
+[06:47] to skip the resume pile, and how to effortlessly market and sell your engineering skills without
+[06:52] feeling fake or awkward.
+[06:54] I'll give you an example.
+[06:55] One of our students, Amanda, got connected with our Rust recruiter network and landed
+[06:59] a Rust job in only a couple of weeks.
+[07:02] How quickly we were able to get her a Rust job actually shocked her.
+[07:05] Another soon of ours, Chris, went from getting only one interview opportunity a month to getting
+[07:10] interviews every week after we helped completely transform his portfolio and resume.
+[07:14] These results are possible because they followed the three-step roadmap that I've been presenting
+[07:18] to you today.
+[07:20] And here at Let's Get Rusty, we're laser focused on helping our students become high-performing
+[07:24] Rust developers, and landing them Rust job offers in the end.
+[07:27] At this point you might think, Bogdan, this three-step roadmap is fire, but how do I apply
+[07:32] it and make becoming a Rust developer a reality?
+[07:35] Because I'm tired of spending months and months running in circles.
+[07:37] I'm tired of wasting my time and not making any real progress.
+[07:41] Now I know how frustrating that could feel, and fortunately, here are two things I could
+[07:45] do for you today.
+[07:46] First, I want to give you access to our Rust Career Starter Pack, a curated set of
+[07:51] high-level video trainings we've handpicked to fast-track your Rust learning and job preparation.
+[07:55] By completing a quick 30-second survey below, you'll immediately get access to our Rust
+[08:00] Career Starter Pack.
+[08:01] Second, for those who complete the survey, we're now officially opening up our calendar
+[08:05] for you to book a Rust strategy call with one of our instructors.
+[08:09] During this call, we'll review your completed survey, build a custom plan to help you
+[08:13] become a Rust developer, and more importantly, we'll assess your situation, and see if
+[08:17] you'd be qualified for our live mentorship program, where we can walk you through this
+[08:20] exact three-step roadmap we covered today.
+[08:23] Fundamentals, Portfolio, a Professional Network.
+[08:26] So you don't have to figure this out alone.
+[08:28] Our students, like Ryan at Elasticsearch or Sean at Toyota, use this program to go
+[08:32] from being stuck in tutorial mode to becoming professional Rust developers.
+[08:37] But this program is only for serious developers ready to commit and take their Rust career
+[08:41] to the next level.
+[08:42] On top of that, we only have a few strategy call spots open each week, and they go
+[08:46] quick.
+[08:47] So make sure to fill out the survey and lock in your spot as soon as you can.
+[08:50] This is your opportunity, you don't have to be stuck in tutorial mode, or struggle
+[08:53] to land and perform at your first Rust job.
+[08:56] With the proper support, you can be the next Ryan, Sean, or Sydney, building amazing Rust
+[09:00] software at an amazing tech company.
+[09:03] So fill out the survey and schedule your call.
+[09:05] Grab your free Rust career starter pack, and let's make your Rust career happen.
+[09:09] You can absolutely do this.
+[09:10] So fill out the survey below, and we'll talk soon.

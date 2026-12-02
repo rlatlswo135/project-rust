@@ -1,0 +1,7 @@
+[package]
+name = "order-service"
+version = "0.1.0"
+edition = "2024"
+
+# 의존성은 마일스톤마다 `cargo add`로 추가한다 (README 참고).
+[dependencies]

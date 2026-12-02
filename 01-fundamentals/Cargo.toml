@@ -1,0 +1,8 @@
+[workspace]
+resolver = "3"
+members = [
+    "week1-ownership",
+    "week2-types",
+    "week3-errors-traits",
+    "week4-async",
+]
